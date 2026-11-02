@@ -1,4 +1,4 @@
-name: Link rot sweep
+github.com/moby/moby/clientname: Link rot sweep
 
 on:
   schedule:
