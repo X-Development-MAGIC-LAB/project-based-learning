@@ -1,34 +1,24 @@
 ![X Development MAGIC LAB logo](logo.png)
 
-## X Development MAGIC✨️LAB
+## Hi, I'm Shane Pingleton
+
+**Owner / Super Admin, and Project Manager, for X Development MAGIC✨️LAB**
+
+Welcome! All are welcome here — everyone is welcome to explore, learn, and participate.
+
+I'm Shane Pingleton, also known as TheBrofessor / lead-cmyk. I run X Development MAGIC✨️LAB, a public organization intended to make development, learning, technology, and innovation accessible to everyone.
 
 **Public • Free access to everyone • Open to participation**
 
-**Owner / Super Administrator and Head of Operations:** Shane Pingleton
-
-Welcome! X Development MAGIC✨️LAB is a public organization intended to make development, learning, technology, and innovation accessible to everyone.
-
-- Publicly available organization resources are free to access.
+- Publicly available resources are free to access.
 - Everyone is welcome to explore and participate.
-- No organization membership fee is required to view public resources.
-- Contributions and reuse remain subject to each repository's contribution guidelines, license, and any applicable third-party terms.
+- No membership fee is required to view public resources.
 
 ## Donations & Sponsorship
 
 **Donations and sponsorships are welcome.** Support is voluntary and helps sustain ongoing development, project resources, infrastructure, and community participation.
 
 To discuss sponsoring the organization or making a donation, please contact the organization through its GitHub page. No payment or donation link is published in this repository at this time.
-
-## Developer Logo
-![X Development MAGIC LAB logo](logo.png)
-
-The developer mark represents the development identity of X Development MAGIC✨️LAB.
-
-## Administration & Development
-
-This project is maintained under the X Development MAGIC✨️LAB organization. Project administration and development coordination are handled by the organization's designated administrators and contributors.
-
-**Organization:** X-Development-MAGIC-LAB
 
 ## Code of Conduct
 
@@ -41,6 +31,8 @@ X Development MAGIC LAB is a place for a good, positive, honest work environment
 - Keep it positive: no harassment, hateful language, personal attacks, or dishonest behaviour.
 
 If you see behaviour that goes against this code of conduct, please let the project administrators know through the organization's GitHub page so it can be looked into fairly.
+
+**Organization:** X-Development-MAGIC-LAB
 
 # Project Based Learning
 
